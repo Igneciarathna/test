@@ -1,0 +1,174 @@
+/* [project]/app/styles/HeroSection.module.css [app-client] (css) */
+.HeroSection-module__roj82G__featureItem {
+  color: #1f2937;
+  align-items: center;
+  gap: .5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+}
+
+.HeroSection-module__roj82G__heroFeatures {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .75rem;
+  margin-bottom: 2.5rem;
+  display: flex;
+}
+
+.HeroSection-module__roj82G__featureBadge {
+  background: #fff;
+  border-radius: 9999px;
+  align-items: center;
+  gap: .5rem;
+  padding: .5rem 1.25rem;
+  font-size: .875rem;
+  display: flex;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+}
+
+.HeroSection-module__roj82G__checkmark {
+  color: #57b846;
+  font-size: 1rem;
+}
+
+.HeroSection-module__roj82G__heroButtons {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  display: flex;
+}
+
+.HeroSection-module__roj82G__phoneSVG {
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, .2));
+  z-index: 1000;
+  position: relative;
+}
+
+.HeroSection-module__roj82G__btnPrimary {
+  color: #fff;
+  cursor: pointer;
+  background: #57b846;
+  border: none;
+  border-radius: .5rem;
+  padding: .75rem 1.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  transition: background .3s;
+}
+
+.HeroSection-module__roj82G__btnPrimary:hover {
+  background: #57b846;
+}
+
+.HeroSection-module__roj82G__btnSecondary {
+  color: #57b846;
+  cursor: pointer;
+  background: none;
+  border: 2px solid #57b846;
+  border-radius: .5rem;
+  padding: .75rem 1.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  transition: background .3s, color .3s;
+}
+
+.HeroSection-module__roj82G__btnSecondary:hover {
+  background: #e6f9f1;
+}
+
+.HeroSection-module__roj82G__floatingIcons {
+  pointer-events: none;
+  z-index: 5;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.HeroSection-module__roj82G__floatingIcon {
+  text-align: center;
+  background: #fff;
+  border-radius: .75rem;
+  width: 100px;
+  padding: .75rem 1rem;
+  transition: transform .3s;
+  animation: 4s ease-in-out infinite HeroSection-module__roj82G__float;
+  position: absolute;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+@keyframes HeroSection-module__roj82G__float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.HeroSection-module__roj82G__mobileIcons {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .HeroSection-module__roj82G__floatingIcons {
+    display: none;
+  }
+
+  .HeroSection-module__roj82G__mobileIcons {
+    display: flex;
+  }
+
+  .HeroSection-module__roj82G__mobileIcons .HeroSection-module__roj82G__iconEmoji {
+    font-size: 1.6rem;
+  }
+
+  .HeroSection-module__roj82G__mobileIcons .HeroSection-module__roj82G__iconLabel {
+    color: #6b7280;
+    margin-top: .25rem;
+    font-size: .85rem;
+  }
+
+  .HeroSection-module__roj82G__mobileIcons > div {
+    text-align: center;
+    background: #fff;
+    border-radius: .75rem;
+    width: 90px;
+    padding: .75rem 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+  }
+}
+
+.HeroSection-module__roj82G__animatedIcon {
+  background: #57b846;
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+  animation: 1.8s infinite HeroSection-module__roj82G__pulse;
+  position: relative;
+  box-shadow: 0 0 rgba(87, 184, 70, .7);
+}
+
+@keyframes HeroSection-module__roj82G__pulse {
+  0% {
+    box-shadow: 0 0 rgba(87, 184, 70, .7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 8px rgba(87, 184, 70, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 rgba(87, 184, 70, 0);
+  }
+}
+
+/*# sourceMappingURL=app_styles_HeroSection_module_72557b85.css.map*/
